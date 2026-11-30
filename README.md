@@ -7,5 +7,5 @@ Bu depo, Github'ı öğrenirken oluşturduğum ilk depo.
 ## Hobilerim
 - kodlama
 - dizi izlemek
--[Ilk programım](kodlar\merhaba.py)
-![Ekran Görüntüsü](foto.png)
+-[Ilk programım](kodlar/hello.py)
+![Ekran Görüntüsü](kodlar/foto.png)
