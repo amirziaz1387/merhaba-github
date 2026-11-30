@@ -8,4 +8,4 @@ Bu depo, Github'ı öğrenirken oluşturduğum ilk depo.
 - kodlama
 - dizi izlemek
 -[Ilk programım](kodlar/hello.py)
-![Ekran Görüntüsü](kodlar/foto.png)
+![Ekran Görüntüsü](foto.png)
